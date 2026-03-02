@@ -2,7 +2,7 @@ import os
 import pandas as pd
 from google.cloud import storage
 
-BUCKET = os.environ["BUCKET", "flight_india_dataset"]
+BUCKET = os.environ.get("BUCKET", "flight_india_dataset")
 RAW_BLOB = os.environ.get("RAW_BLOB", "raw/Clean_Dataset.csv")
 OUT_BLOB = os.environ.get("OUT_BLOB", "processed/flights_processed.parquet")
 
